@@ -6,7 +6,7 @@ import StatusBadge, { type UserStatus } from "./StatusBadge";
 import { Heart, MessageCircle, Share, MoreHorizontal, Bookmark, TrendingUp } from "lucide-react";
 import { useState } from "react";
 
-interface PostCardProps {
+export interface PostCardProps {
   id: string;
   user: {
     username: string;

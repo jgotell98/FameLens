@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Home, Trophy, Plus, Zap, User } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import { link } from "fs";
 
 interface BottomNavigationProps {
   activeTab: string;
@@ -9,11 +10,11 @@ interface BottomNavigationProps {
 }
 
 const navItems = [
-  { id: "feed", icon: Home, label: "Feed" },
-  { id: "rankings", icon: Trophy, label: "Rankings" },
-  { id: "upload", icon: Plus, label: "Upload" },
-  { id: "stories", icon: Zap, label: "Stories" },
-  { id: "profile", icon: User, label: "Profile" }
+  { id: "feed", icon: Home, label: "Feed", link:"/" },
+  { id: "rankings", icon: Trophy, label: "Rankings", link:"/rankings" },
+  { id: "upload", icon: Plus, label: "Upload", link:"/upload" },
+  { id: "stories", icon: Zap, label: "Stories", link:"/stories" },
+  { id: "profile", icon: User, label: "Profile", link:"/profile" }
 ];
 
 export default function BottomNavigation({ 
